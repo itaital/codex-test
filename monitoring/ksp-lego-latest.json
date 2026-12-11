@@ -1,11 +1,11 @@
 {
   "source": "https://ksp.co.il/web/cat/42..1215..3605",
-  "checkedAt": "2026-11-25T20:12:20+03:00",
+  "checkedAt": "2026-12-11T10:42:10+03:00",
   "status": "error",
   "reason": "KSP loaded, but no products were parsed and there was no explicit empty-category message. Refusing to report an empty store.",
   "diagnostics": {
     "title": "KSP Forbidden 403",
-    "htmlLength": 21314,
+    "htmlLength": 21336,
     "networkMatches": 0,
     "domMatches": 0,
     "categorySignals": []
